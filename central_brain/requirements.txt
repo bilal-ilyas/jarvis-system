@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+pgvector
+langgraph
+langchain
+langchain-groq
+cryptography
+pydantic-settings
+python-multipart
+websockets
+python-jose[cryptography]
+passlib[bcrypt]

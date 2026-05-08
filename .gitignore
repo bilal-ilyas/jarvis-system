@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+npm_output.log
+node_modules/
+build/
+dist/
+.expo/
+*.webm
+/home/jules/verification/

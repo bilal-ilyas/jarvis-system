@@ -1,0 +1,14 @@
+requests
+websockets
+cryptography
+pyautogui
+opencv-python
+numpy
+sounddevice
+scipy
+ollama
+torch
+openai-whisper
+python-dotenv
+psutil
+scapy
